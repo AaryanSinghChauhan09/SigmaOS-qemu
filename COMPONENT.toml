@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-qemu"
+kind = "cli_tool"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-qemu"
+license = "GPL-3.0-or-later"
+description = "SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["qemu_img_helper"]
+depends_on = ["sigmaos-kvm"]
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; subcommands verified"
+next_milestone = "VM profile presets"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
