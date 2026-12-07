@@ -24,6 +24,7 @@ need_qemu_img() {
 resolve() {
     local p="$1"
     [[ "$p" = /* ]] && { echo "$p"; return; }
+    case "/$p/" in */../*) echo "[qemu] path escapes VM dir: $p" >&2; return 1 ;; esac
     echo "$IMG_DIR/$p"
 }
 
@@ -40,31 +41,32 @@ case "$cmd" in
         fmt="${4:-qcow2}"
         mkdir -p "$IMG_DIR"
         case "$name" in *.img|*.qcow2|*.raw) ;; *) name="$name.$fmt" ;; esac
-        target="$(resolve "$name")"
+        target="$(resolve "$name")" || exit 1
         [[ -e "$target" ]] && { echo "[qemu] exists: $target" >&2; exit 1; }
         qemu-img create -f "$fmt" "$target" "$size"
         echo "$target"
         ;;
     info)
-        img="$(resolve "${2:-}")"
+        img="$(resolve "${2:-}")" || exit 1
         [[ -f "$img" ]] || { echo "[qemu] not found: $img" >&2; exit 1; }
         qemu-img info "$img"
         ;;
     convert)
-        src="$(resolve "${2:-}")"; dst="${3:-}"
+        src="$(resolve "${2:-}")" || exit 1; dst="${3:-}"
         [[ -f "$src" && -n "$dst" ]] || { echo "[qemu] usage: sigmaos-qemu convert <src> <dst> [fmt]" >&2; exit 2; }
         fmt="${4:-qcow2}"
         mkdir -p "$IMG_DIR"
         case "$dst" in *.img|*.qcow2|*.raw) ;; *) dst="$dst.$fmt" ;; esac
-        qemu-img convert -f qcow2 -O "$fmt" "$src" "$(resolve "$dst")"
+        target="$(resolve "$dst")" || exit 1
+        qemu-img convert -f qcow2 -O "$fmt" "$src" "$target"
         ;;
     resize)
-        img="$(resolve "${2:-}")"; size="${3:-}"
+        img="$(resolve "${2:-}")" || exit 1; size="${3:-}"
         [[ -f "$img" && -n "$size" ]] || { echo "[qemu] usage: sigmaos-qemu resize <image> <size>" >&2; exit 2; }
         qemu-img resize "$img" "$size"
         ;;
     check)
-        img="$(resolve "${2:-}")"
+        img="$(resolve "${2:-}")" || exit 1
         [[ -f "$img" ]] || { echo "[qemu] not found: $img" >&2; exit 1; }
         qemu-img check "$img"
         ;;
