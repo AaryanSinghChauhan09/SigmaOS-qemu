@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Shell tool(s): sigmaos-qemu
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** sigmaos-qemu: block '..' in relative image paths (2 days ago)
+- **Last commit:** docs: add AI-AGENT-STATUS.md (generated component status + agent rules) (3 hours ago)
 - **Working tree:** clean
 
 ## Connection status
