@@ -1,6 +1,6 @@
 ---
 name: sigmaos-qemu-maintenance
-description: Maintain SigmaOS-qemu (sigmaos): SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
+description: "Maintain SigmaOS-qemu (sigmaos): SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img."
 ---
 
 # SigmaOS-qemu Maintenance & Parity Skill
