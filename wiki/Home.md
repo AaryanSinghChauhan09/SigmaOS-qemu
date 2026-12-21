@@ -4,7 +4,7 @@ SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qem
 
 ## Overview
 
-`SigmaOS-qemu` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-qemu` — SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
