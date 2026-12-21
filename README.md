@@ -16,6 +16,18 @@ VM profile presets
 
 bash -n clean; subcommands verified
 
+## Quick start
+
+```sh
+./sigmaos-qemu --help
+```
+
+## What's next
+
+- Declared next milestone: VM profile presets
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
