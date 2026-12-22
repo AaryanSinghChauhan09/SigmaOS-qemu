@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["qemu_img_helper"]
-depends_on = ["sigmaos-kvm"]
-
+depends_on = ["SigmaOS-kvm"]
 [maturity]
 status = "Stable"
 test_evidence = "bash -n clean; subcommands verified"
