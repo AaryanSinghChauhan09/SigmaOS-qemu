@@ -6,7 +6,7 @@
 - **Implementation:** shell tool(s): `sigmaos-qemu`
 - **Tests:** `tests/` present
 - **Provides:** `qemu_img_helper`
-- **Depends on:** `sigmaos-kvm`
+- **Depends on:** `SigmaOS-kvm`
 
 ## Next milestone
 
@@ -56,3 +56,4 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-kvm](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm) — declared dependency
+
