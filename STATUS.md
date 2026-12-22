@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  qemu_img_helper
+- Provides:  `qemu_img_helper`
 - Depends on:  sigmaos-kvm
 - Interconnect hook: `tools-sigmaos.sh`
 
