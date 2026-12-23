@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-qemu"
+name = "SigmaOS-qemu"
 kind = "cli_tool"
 version = "1.0.0"
 format = "source"
