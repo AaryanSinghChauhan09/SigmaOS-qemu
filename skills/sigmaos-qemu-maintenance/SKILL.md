@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-qemu` code, tests, manifests, or docu
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "qemu_img_helper" |
-| **Depends on** | "sigmaos-kvm" |
+| **Depends on** | "SigmaOS-kvm" |
 
 ## 2. Current Status
 
