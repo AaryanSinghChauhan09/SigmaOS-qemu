@@ -55,4 +55,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-kvm](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm) — declared dependency
+- [SigmaOS-kvm](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm) — SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
