@@ -56,4 +56,3 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-kvm](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm) — declared dependency
-
