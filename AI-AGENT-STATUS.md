@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-qemu
-- **Description:** SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
+- **Description:** QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
 - **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-qemu`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
